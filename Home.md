@@ -1,12 +1,14 @@
 <body>
-<h1>Acta 30/01/2023</h1>
+<h1>Acta del  30/01/2023</h1>
 <section>
-<h2>Autores</h2>
-<p>Abel Busto Dopazo UO284262</p>
-<p>Juan Hermosa Casaprima UO276839</p>
-<p>Juan Esteban Perilla Torres UO298891</p>
-<p>Paula Suárez Prieto UO269745</p>
-<p>Adrián Fernández Álvarez UO282154</p>
+<h2>Participantes</h2>
+<ul>
+<li>Abel Busto Dopazo UO284262</li>
+<li>Juan Hermosa Casaprima UO276839</li>
+<li>Juan Esteban Perilla Torres UO298891</li>
+<li>Paula Suárez Prieto UO269745</li>
+<li>Adrián Fernández Álvarez UO282154</li>
+</ul>
 </section>
 <section>
 <h2>Decisiones tomadas</h2>
