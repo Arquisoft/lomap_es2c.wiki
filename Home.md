@@ -1,5 +1,5 @@
 <body>
-<h1>Home</h1>
+<h1>Wiki del grupo es2c</h1>
 <section>
 <h2>Miembros del equipo</h2>
 <ul>
