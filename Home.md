@@ -14,6 +14,7 @@
 <h2>Enlaces a las actas:</h2>
 <ul>
 <li><a href="https://github.com/Arquisoft/lomap_es2c/wiki/01.-Acta-del-30-01-2023">01. Acta del 30/01/2023</a></li>
+<li><a href="https://github.com/Arquisoft/lomap_es2c/wiki/02.-Acta-del-06-02-2023">02. Acta del 06/02/2023</a></li>
 </ul>
 </section>
 <section>
