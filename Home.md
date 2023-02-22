@@ -18,6 +18,7 @@
 <li><a href="https://github.com/Arquisoft/lomap_es2c/wiki/03.-Acta-del-09-02-2023">03. Acta del 09/02/2023</a></li>
 <li><a href="https://github.com/Arquisoft/lomap_es2c/wiki/04.-Acta-del-13-02-2023">04. Acta del 13/02/2023</a></li>
 <li><a href="https://github.com/Arquisoft/lomap_es2c/wiki/05.-Acta-del-20-02-2023">05. Acta del 20/02/2023</a></li>
+<li><a href="https://github.com/Arquisoft/lomap_es2c/wiki/06.-Acta-del-22-02-2023">06. Acta del 22/02/2023</a></li>
 </ul>
 </section>
 <section>
