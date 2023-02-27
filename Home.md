@@ -8,6 +8,7 @@
 <li>Juan Esteban Perilla Torres UO298891 (Abandono)</li>
 <li>Paula Suárez Prieto UO269745</li>
 <li>Adrián Fernández Álvarez UO282154</li>
+<li>Guillermo Pulido Fernández UO282716</li>
 </ul>
 </section>
 <section>
