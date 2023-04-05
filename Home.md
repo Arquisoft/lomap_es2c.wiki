@@ -4,7 +4,7 @@
 <h2>Miembros del equipo</h2>
 <ul>
 <li>Abel Busto Dopazo UO284262</li>
-<li>Juan Hermosa Casaprima UO276839</li>
+<li>Juan Hermosa Casaprima UO276839 (Abandono)</li>
 <li>Juan Esteban Perilla Torres UO298891 (Abandono)</li>
 <li>Paula Suárez Prieto UO269745</li>
 <li>Adrián Fernández Álvarez UO282154</li>
